@@ -1,0 +1,67 @@
+name: Rule specification
+description: Propose or clarify a rule specification without approving the mechanic.
+labels:
+  - "area: rules"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Classifications are provisional workflow labels, not approval of a mechanic.
+        Use original wording, identify uncertain interpretations, and flag licensing or attribution questions.
+        Human approval and source verification remain separate requirements.
+  - type: textarea
+    id: objective
+    attributes:
+      label: Rule objective
+      description: What should this rule specification address?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source references
+      description: Include title, version, section, link, and access date when known. State what remains unverified.
+    validations:
+      required: true
+  - type: dropdown
+    id: classification
+    attributes:
+      label: Provisional classification
+      description: Select applicable classifications, or leave unselected if unresolved. Identify classifications per component in the behavior field.
+      multiple: true
+      options:
+        - SRD_ORIGINAL
+        - SRD_MODIFIED
+        - PROJECT_ORIGINAL
+        - IMPLEMENTATION_DETAIL
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Mechanical behavior
+      description: Describe proposed inputs, resolution, outputs, and state changes; identify unknowns instead of guessing.
+    validations:
+      required: true
+  - type: textarea
+    id: edge-cases
+    attributes:
+      label: Edge cases
+      description: Include boundaries, invalid inputs, and failure cases where relevant.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: Provide original, reproducible examples where available.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable criteria, including deterministic checks where applicable.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Unresolved questions
+      description: List ambiguities, decisions requiring approval, and licensing concerns.
