@@ -7,11 +7,18 @@
 - [.github/instructions/](../../.github/instructions/) contains instructions for specific paths and technical areas.
 - [.github/agents/](../../.github/agents/) defines specialist responsibilities and restrictions.
 - This guide (`docs/agents/README.md`) describes working procedures.
+- [Project status](project-status.md) tracks coordination milestones, dependencies, blockers and the next proposed action.
 - [docs/product/](../product/) records functional requirements and decisions.
 - [docs/architecture/](../architecture/) documents the architecture and its ADRs.
 - [docs/rules/](../rules/README.md) records game rules, decisions and the current rules transition.
 
 Links help readers navigate between documents. Each document governs its own scope. Respect accepted decisions and report any conflicts to the project owner before proceeding.
+
+## Session recovery
+
+1. Check the current branch and working tree. Read [project status](project-status.md) and the shared instructions before planning work.
+2. Compare the last verified milestone with Git history and the current branch. Local remote-tracking references can be stale. Use the shared GitHub workflow below for authorized checks of linked Issues, PRs and Projects.
+3. Summarize the last confirmed outcome, current priority, blockers and next action for the Product Owner. Distinguish unverified information from confirmed facts. A proposed next action grants no permission to execute it.
 
 ## Task prompts
 
@@ -53,6 +60,8 @@ Use GitHub MCP for authorized reads when available. If unavailable, report it an
 Use [Prepare GitHub Issue](../../.github/prompts/prepare-github-issue.prompt.md) on a small Issue without editing it. Ask QA Engineer to [review a small change](../../.github/prompts/review-github-pull-request.prompt.md). Use [Implement GitHub Issue](../../.github/prompts/implement-github-issue.prompt.md) only after these checks and explicit task approval.
 
 ## Maintenance
+
+Codex proposes a [status update](project-status.md) when a phase starts or ends, priorities change, a blocker appears or clears, or a review leaves follow-up work. Include it in the relevant PR when possible. Record the verification date and link the evidence. Confirm integration before marking work complete. Keep task details in Issues, live tracking in Projects and decisions in their owning documents.
 
 Update these instructions when:
 - An ADR changes.
