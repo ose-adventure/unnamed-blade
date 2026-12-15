@@ -1,13 +1,13 @@
 ---
 name: Adventure Engine — scenes and choices
 description: Standards for structured adventure content, scene navigation, conditions, and effects.
-applyTo: "packages/adventure-engine/**/*.ts,packages/game-content/**/*"
+applyTo: "libs/adventure-engine/**/*.ts,libs/game-content/**/*"
 ---
 
 # Adventure engine instructions
 
 - Model an adventure as structured, versioned content rather than hard-coded UI navigation.
-- Keep scene graph traversal and choice eligibility separate from OSE rule resolution.
+- Keep scene graph traversal and choice eligibility separate from rule resolution.
 - Represent preconditions and effects explicitly; avoid arbitrary executable JavaScript in authored adventure data.
 - Validate references, required fields, condition operands, effect payloads, and transition targets.
 - Define deterministic evaluation order for conditions and effects.

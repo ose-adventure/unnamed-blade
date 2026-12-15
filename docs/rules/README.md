@@ -1,8 +1,14 @@
 # Base documental de reglas
 
+## Transición de reglas de Unnamed Blade (UB)
+
+La nueva base aprobada es SRD 5.2.1 bajo CC BY 4.0. La migración desde Old-School Essentials (OSE) se realizará en una fase independiente. Conservar la atribución y verificar el alcance de la licencia de cada fuente antes de publicar.
+
+El perfil `ose-classic`, DR-000 a DR-016 y las referencias OSE de DF-007, RF-CHR-01 y RF-RUL-06 documentan la base anterior. No trasladar automáticamente mecánicas, clasificaciones ni permisos al SRD. Las secciones siguientes describen el material OSE pendiente de revisión.
+
 ## Propósito y alcance
 
-Esta carpeta conserva las decisiones de reglas aprobadas, las fuentes consultadas y el método para producir especificaciones verificables de OSE Adventure. No sustituye los requisitos de producto ni las decisiones arquitectónicas, y no convierte por sí sola una decisión aprobada en una mecánica OSE verificada.
+Esta carpeta conserva las decisiones de reglas aprobadas, las fuentes consultadas y el método para producir especificaciones verificables del proyecto bajo su nombre anterior, OSE Adventure. No sustituye los requisitos de producto ni las decisiones arquitectónicas, y no convierte por sí sola una decisión aprobada en una mecánica OSE verificada.
 
 La base inicial define el perfil `ose-classic` y consolida DR-000 a DR-016. Las especificaciones individuales se crearán en bloques posteriores. No contiene reglas ejecutables, esquemas de perfil ni texto reproducido de libros.
 

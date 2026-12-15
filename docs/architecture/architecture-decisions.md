@@ -1,4 +1,4 @@
-# OSE Adventure — Decisiones arquitectónicas
+# Unnamed Blade — Decisiones arquitectónicas
 
 **Estado:** decisiones generales aprobadas por el responsable del producto.  
 **Fecha:** 2026-12-10  
@@ -7,7 +7,7 @@
 
 ## 1. Propósito y alcance
 
-Este documento consolida las siete decisiones arquitectónicas (DA) aprobadas para OSE Adventure. Es una entrada normativa para el agente Architect y para los agentes de implementación. No sustituye los requisitos funcionales, las decisiones funcionales DF-001 a DF-012 ni los ADR individuales disponibles en docs/architecture/adr/. La aprobación de una arquitectura no implica que esté implementada ni que se hayan aprobado todos sus detalles técnicos.
+Este documento consolida las siete decisiones arquitectónicas (DA) aprobadas para Unnamed Blade. Es una entrada normativa para el agente Architect y para los agentes de implementación. No sustituye los requisitos funcionales, las decisiones funcionales DF-001 a DF-012 ni los ADR individuales disponibles en docs/architecture/adr/. La aprobación de una arquitectura no implica que esté implementada ni que se hayan aprobado todos sus detalles técnicos.
 
 El MVP es una aplicación web de aventuras individuales para un jugador que controla un personaje, basada en OSE Classic. Se priorizan la simplicidad operativa, la extensibilidad controlada, la seguridad, la recuperación de partidas y la separación entre reglas, narrativa e infraestructura. Las campañas persistentes, el editor comunitario y las variantes avanzadas quedan fuera del MVP.
 
@@ -290,8 +290,8 @@ Permite reutilizar comportamientos sin convertir el motor en un catálogo de exc
 - Los cambios de estado pasan por un flujo único de validación, resolución y persistencia.
 - Pruebas unitarias de motores y extensiones, integración de persistencia y autenticación, contratos de API y pruebas E2E. La estrategia concreta deberá documentarse.
 - Validar entradas externas en tiempo de ejecución; no confiar únicamente en los tipos TypeScript.
-- Mantener trazabilidad de decisiones, requisitos y cambios mediante Jira y GitHub.
-- Los agentes no modifican decisiones aprobadas, inventan reglas OSE, escriben en Jira, hacen push a main ni fusionan PR sin autorización expresa.
+- Mantener trazabilidad de decisiones, requisitos y cambios mediante GitHub Issues, GitHub Projects y PR.
+- Los agentes respetan las decisiones aprobadas, no inventan reglas, no hacen push a main ni fusionan PR. Toda escritura remota exige autorización expresa y todo cambio requiere revisión humana.
 
 ## 11. Decisiones de detalle pendientes
 
@@ -322,7 +322,7 @@ Ubicación propuesta: `docs/architecture/`.
 - `content-architecture.md`: contenido, versiones y extensiones.
 - `adr/`: ADR individuales, preservando los existentes y su numeración; relacionar cada ADR con su DA correspondiente.
 
-Architect deberá contrastar estos entregables con los documentos funcionales y el estado real del repositorio. Si detecta contradicciones o decisiones faltantes, deberá comunicarlas para aprobación. No iniciar la implementación ni modificar Jira como consecuencia automática de este documento.
+Architect deberá contrastar estos entregables con los documentos funcionales y el estado real del repositorio. Si detecta contradicciones o decisiones faltantes, deberá comunicarlas para aprobación. No iniciar la implementación ni modificar GitHub Issues o Projects como consecuencia automática de este documento.
 
 ## 13. Estado de implementación
 

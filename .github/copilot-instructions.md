@@ -1,10 +1,10 @@
-# OSE Adventure — GitHub Copilot Instructions
+# Unnamed Blade — GitHub Copilot Instructions
 
 ## 1. Product context
 
-OSE Adventure is a public web application for solo, choice-driven adventures inspired by the Old-School Essentials (OSE) tabletop role-playing game. One player controls one player character. The application provides narrative scenes, choices, exploration, encounters, combat, inventory, character progression, and persistent game sessions.
+Unnamed Blade (UB) is a public web application for solo, choice-driven adventures. One player controls one character through narrative scenes, choices, exploration, encounters, combat, inventory management and progression in persistent game sessions.
 
-The product is not a multiplayer game in its initial scope. Do not design party-management or real-time multiplayer features unless a Jira issue explicitly requests them.
+The product is not a multiplayer game in its initial scope. Do not design party-management or real-time multiplayer features unless a GitHub Issue explicitly requests them.
 
 ## 2. Intended technology (planned baseline)
 
@@ -17,8 +17,8 @@ The product is not a multiplayer game in its initial scope. Do not design party-
 - Unit/integration testing: Jest (or the framework configured by the repository).
 - End-to-end testing: Playwright.
 - CI: GitHub Actions.
-- Work tracking: Jira.
-- IDE/agent environment: Visual Studio Code + GitHub Copilot.
+- Task management: GitHub Issues. Planning and tracking: GitHub Projects (Kanban).
+- IDE/agent environment: Visual Studio Code, GitHub Copilot and Codex.
 
 Important: this is the intended stack, not permission to invent configuration. Inspect the repository and package manifests first. If a technology or version has not yet been installed or selected, report that rather than assuming it exists.
 
@@ -29,9 +29,11 @@ Before changing code:
 2. Read applicable files under `.github/instructions/`.
 3. Read the relevant architecture and product documents under `docs/`.
 4. Inspect the current implementation, package manifests, Nx configuration, tests, and CI workflows.
-5. Check the Jira issue and its acceptance criteria when Jira context is available.
+5. Check the linked GitHub Issue and acceptance criteria using the [shared workflow](../docs/agents/README.md).
 
-Existing code and accepted Architecture Decision Records (ADRs) are authoritative unless the issue explicitly changes them. Do not silently override an accepted decision. If documentation conflicts with implementation, report the discrepancy and ask for a decision when it affects scope or architecture.
+Accepted architecture decisions remain authoritative. A GitHub Issue may propose a change to an accepted decision. The Issue alone does not constitute approval. Implement the change only after the project owner explicitly approves it and the corresponding architecture documentation has been updated.
+
+If documentation conflicts with implementation, report the discrepancy and ask for a decision when it affects scope or architecture.
 
 ## 4. Architecture principles
 
@@ -50,10 +52,10 @@ The proposed directory names are targets only. Follow the actual Nx project stru
 
 ## 5. Game rules and intellectual property
 
-- The target ruleset is Old-School Essentials, not D&D 5e.
-- Do not import assumptions from D&D 5e, later editions, or other retroclones.
-- Never invent a rule and present it as an official OSE rule.
-- Distinguish clearly between: (a) verified OSE rule, (b) project house rule, (c) unresolved interpretation, and (d) implementation choice.
+- Follow the [rules transition](../docs/rules/README.md). The approved base is SRD 5.2.1 (CC BY 4.0). Migration from OSE is pending.
+- Preserve attribution. Never infer mechanics or licensing from another edition, source or legacy profile.
+- Never present invented rules as official.
+- Distinguish verified source rules, approved house rules, unresolved interpretations and implementation choices.
 - Record a source reference for every rules mechanic that is implemented.
 - If the source is ambiguous or unavailable, stop and raise a question rather than guessing.
 - Do not copy or reproduce protected rulebook text, tables, artwork, layout, or substantial expressive content without confirmed permission.
@@ -105,16 +107,16 @@ The proposed directory names are targets only. Follow the actual Nx project stru
 - Run the narrowest relevant tests first, then the broader checks configured by the repository.
 - Report exactly which commands were run and whether they passed. Never claim a test passed if it was not run.
 
-## 10. Jira and Git workflow
+## 10. GitHub and Git workflow
 
-- Use the Jira issue key in branch names, commits, and Pull Request titles when an issue key is supplied (for example `OSE-123`).
+- Follow the [shared Kanban workflow](../docs/agents/README.md). When an issue number is supplied, use it in branch names, commits and PR titles. Link the issue in the PR body.
 - Keep changes limited to the issue's scope.
-- Do not create, edit, transition, assign, or close Jira issues unless the user explicitly asks for that action.
+- Human review is required for every change. Obtain explicit authorization before pushing, creating or modifying remote resources (including Issues, PRs and Projects), or changing project configuration. Respect stricter role limits.
 - Do not merge Pull Requests.
 - Do not push to `main` or commit directly to `main`.
 - Do not bypass branch protection or CI checks.
 - Before creating a branch, commit, push, or Pull Request, follow the user's requested workflow and ask if authorization is unclear.
-- Never claim Jira or GitHub was updated unless the corresponding tool/action confirms success.
+- Report GitHub updates only when confirmed by the tool. Leave the human review checklist to the reviewer.
 
 ## 11. Agent operating protocol
 
@@ -142,7 +144,7 @@ If requirements conflict, acceptance criteria are incomplete, or a rules interpr
 
 ## Product documentation
 
-The following documents define the functional baseline of OSE Adventure:
+The following documents define the functional baseline of Unnamed Blade:
 
 - `docs/product/product-vision.md`
 - `docs/product/functional-requirements.md`
@@ -159,7 +161,7 @@ All agents must:
 - Distinguish approved requirements from proposals.
 - Never implement post-MVP functionality without explicit approval.
 - Never resolve pending product decisions unilaterally.
-- Report conflicts between Jira issues and product documentation.
+- Report conflicts between GitHub Issues and product documentation.
 - Request clarification when requirements are ambiguous.
 - Use the terminology defined in the product glossary.
 - Keep documentation up to date with any approved changes.

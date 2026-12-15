@@ -1,7 +1,7 @@
 ---
 name: Security and privacy
 description: Security rules for authentication, user data, public APIs, secrets, and dependencies.
-applyTo: "apps/api/**/*,apps/web/**/*,packages/**/*"
+applyTo: "apps/**/*,libs/**/*"
 ---
 
 # Security instructions

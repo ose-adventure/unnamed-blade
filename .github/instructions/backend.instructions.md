@@ -9,7 +9,7 @@ applyTo: "apps/api/**/*.ts"
 - Follow the NestJS version and module conventions already configured.
 - Keep controllers thin: HTTP parsing, guards, DTO validation, and response mapping belong at the transport boundary.
 - Put application behavior in services/use cases and domain behavior in domain libraries.
-- Do not put OSE mechanics directly in controllers, Mongoose schemas, or HTTP DTOs.
+- Do not put game mechanics directly in controllers, Mongoose schemas, or HTTP DTOs.
 - Validate all external input using the repository's configured validation approach.
 - Apply authentication and authorization to every user-owned resource. Never rely only on a user ID supplied by the client.
 - Ensure database queries are scoped to the authenticated user where applicable.
