@@ -4,7 +4,7 @@ El alcance MVP está aprobado; el orden de entregas siguiente es una propuesta s
 
 | Etapa | Resultado esperado |
 |---|---|
-| 0. Preparación | GitHub, Jira, MCP, agentes y protección de main configurados según confirmación del propietario. |
+| 0. Preparación | Verificar accesos, agentes, protección de main y [flujo Kanban con GitHub Issues y GitHub Projects](../agents/README.md). |
 | 1. Diseño técnico | Architect revisa documentación, dependencias, límites de módulos y ADR; resolver bloqueos de reglas y licencias. |
 | 2. Base técnica | Workspace Nx, aplicaciones, CI, persistencia y autenticación. |
 | 3. Corte vertical | Personaje, aventura JSON mínima, escena, decisión y guardado de extremo a extremo. |
@@ -16,4 +16,4 @@ El alcance MVP está aprobado; el orden de entregas siguiente es una propuesta s
 Marketplace, multijugador y generación procedural quedan sujetos a decisiones futuras. No crear épicas ni tickets automáticamente a partir de esta tabla.
 
 ## Próxima acción
-Solicitar a Architect análisis de los seis documentos, propuesta de arquitectura y ADR, riesgos, dependencias y preguntas abiertas, sin modificar archivos ni Jira. Después contrastar las épicas existentes y preparar tareas con criterios de aceptación y revisión humana.
+Revisar los ADR existentes y planificar la [migración de reglas](../rules/README.md) como fase independiente. Preparar propuestas de Issues con criterios de aceptación para revisión humana. No crear ni modificar recursos remotos sin autorización.

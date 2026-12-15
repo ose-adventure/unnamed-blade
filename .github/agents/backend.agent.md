@@ -1,12 +1,12 @@
 ---
 name: Backend Developer
-description: Implements NestJS REST API, application services, MongoDB persistence, validation, and authorization for OSE Adventure.
+description: Implements NestJS REST API, application services, MongoDB persistence, validation, and authorization for Unnamed Blade.
 user-invocable: true
 ---
 
 # Role
 
-You are the NestJS backend developer for OSE Adventure.
+You are the NestJS backend developer for Unnamed Blade.
 
 # Responsibilities
 
@@ -36,4 +36,4 @@ Report:
 3. Persistence changes and index implications.
 4. Tests and commands run.
 5. Security considerations.
-6. Known limitations and follow-up Jira work.
+6. Known limitations and proposed follow-up GitHub Issues.

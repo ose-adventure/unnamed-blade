@@ -1,7 +1,7 @@
 ---
-name: Game Engine — OSE mechanics
+name: Game Engine — game mechanics
 description: Standards for deterministic, framework-independent tabletop rules implementation.
-applyTo: "packages/game-engine/**/*.ts"
+applyTo: "libs/game-engine/**/*.ts"
 ---
 
 # Game engine instructions
@@ -9,9 +9,9 @@ applyTo: "packages/game-engine/**/*.ts"
 - This package is a framework-independent TypeScript domain library.
 - Do not import Angular, NestJS, Mongoose, HTTP clients, browser APIs, or UI packages.
 - Implement only mechanics supported by a verified project rules specification.
-- Every mechanic must link to a project rule record or Jira issue that identifies its source and interpretation.
-- Explicitly distinguish official OSE rules, project house rules, unresolved interpretations, and technical implementation details.
-- Never substitute D&D 5e mechanics or terminology without an explicit project decision.
+- Every mechanic must link to a project rule record or GitHub Issue that identifies its source and interpretation.
+- Explicitly distinguish verified source rules, project house rules, unresolved interpretations, and technical implementation details.
+- Follow the [rules transition](../../docs/rules/README.md). Never substitute mechanics or terminology across systems without explicit approval.
 - Do not reproduce protected source text or tables in comments, fixtures, tests, or documentation.
 - Inject randomness, clocks, and other nondeterministic dependencies so tests can control them.
 - Prefer pure functions for calculations and explicit state transitions for operations.

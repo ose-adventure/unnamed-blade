@@ -9,7 +9,7 @@ applyTo: "apps/web/**/*.{ts,html,scss,css}"
 - Use the Angular version and conventions already present in the repository. Do not upgrade Angular as part of an unrelated task.
 - Prefer standalone components and the project's established Angular style.
 - Keep components focused on presentation and orchestration; move reusable business logic into services or domain libraries.
-- Do not implement authoritative OSE rule resolution in the browser. The backend/game engine owns authoritative outcomes for persisted sessions.
+- Do not implement authoritative rule resolution in the browser. The backend/game engine owns authoritative outcomes for persisted sessions.
 - Treat all API responses and browser storage as untrusted input.
 - Use typed API contracts. Avoid `any`.
 - Follow the repository's established approach for signals, RxJS, forms, routing, and state management; do not introduce a second state-management library without approval.
